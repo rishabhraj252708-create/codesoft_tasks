@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Rishanvi — Modern Business Landing</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-grid">
+			<a class="logo" href="#">Rishanvi</a>
+			<nav class="nav" id="nav">
+				<a href="#features">Features</a>
+				<a href="#about">About</a>
+				<a href="#testimonials">Testimonials</a>
+				<a href="#contact" class="button secondary">Contact</a>
+			</nav>
+			<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-grid">
+				<div>
+					<h1>Design-forward solutions for growing businesses</h1>
+					<p class="lead">We craft delightful digital products that help teams scale, convert, and retain customers.</p>
+					<div class="hero-cta">
+						<a href="#contact" class="button primary">Get Started</a>
+						<a href="#features" class="button ghost">See Features</a>
+					</div>
+				</div>
+				<div class="hero-illus"><img src="businees.jpg" alt="B</div>
+			</div>
+		</section>
+
+		<section id="features" class="section">
+			<div class="container">
+				<h2 class="section-title">Core Features</h2>
+				<div class="features-grid">
+					<article class="card reveal">
+						<h3>Fast Performance</h3>
+						<p>Optimized assets and modern architecture for blazing load times.</p>
+					</article>
+					<article class="card reveal">
+						<h3>Responsive Design</h3>
+						<p>Layouts that adapt beautifully to any device, from phone to desktop.</p>
+					</article>
+					<article class="card reveal">
+						<h3>Secure by Default</h3>
+						<p>Best practices for data protection and privacy built-in.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="section muted">
+			<div class="container two-col">
+				<div class="reveal">
+					<h2>About Rishanvi</h2>
+					<p>We partner with startups and enterprises to deliver product design and engineering that move the needle. Our cross-functional teams ship quickly without sacrificing quality.</p>
+				</div>
+				<div class="stats reveal">
+					<div><strong>120+</strong><span>Projects</span></div>
+					<div><strong>25</strong><span>Team Members</span></div>
+					<div><strong>10k+</strong><span>Users Reached</span></div>
+				</div>
+			</div>
+		</section>
+
+		<section id="testimonials" class="section">
+			<div class="container">
+				<h2 class="section-title">What our clients say</h2>
+				<div class="testimonials-grid">
+					<blockquote class="card reveal">“Rishanvi helped us reimagine our product and boosted conversions by 38%.”<cite>— Utkarsh Verma</cite></blockquote>
+					<blockquote class="card reveal">“Fast, communicative, and detail-oriented — a joy to work with.”<cite>— Rishabh Rajput, Head of Product</cite></blockquote>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section contact-section muted">
+			<div class="container">
+				<h2 class="section-title">Get in touch</h2>
+				<form id="contactForm" class="contact-form reveal" novalidate>
+					<div class="form-grid">
+						<input type="text" id="name" name="name" placeholder="Your name" required>
+						<input type="email" id="email" name="email" placeholder="Email address" required>
+						<textarea id="message" name="message" placeholder="How can we help?" rows="5" required></textarea>
+					</div>
+					<div class="form-actions">
+						<button type="submit" class="button primary">Send message</button>
+						<p id="formMessage" class="form-message" aria-live="polite"></p>
+					</div>
+				</form>
+			</div>
+		</section>
+
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-grid">
+			<div>© <span id="year"></span> Rishanvi. All rights reserved.</div>
+			<div class="footer-links">
+				<a href="#">Privacy</a>
+				<a href="#">Terms</a>
+			</div>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
